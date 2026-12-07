@@ -232,7 +232,7 @@ export function Raport() {
               <td class="n nowrap">{b.nedecise ? <span class="atentie">{b.nedecise} · {bani(b.valoareNedecisa)}</span> : ''}</td>
             </tr>
           ))}
-          <tr><td>Sume manuale: Beetle și partea lui Matei din ce mai era de plătit la credite</td><td class="n gri">{cate(d.manuale.length, 'element', 'elemente')}</td><td class="n"></td>
+          <tr><td>Sume manuale: înțelegeri și costuri din afara extraselor</td><td class="n gri">{cate(d.manuale.length, 'element', 'elemente')}</td><td class="n"></td>
             <td class="n nowrap"><b>{bani(suma(manualeConfirmate, semnManual))}</b></td>
             <td class="n nowrap gri">{manualePropuse.length ? bani(suma(manualePropuse, semnManual)) : ''}</td><td></td></tr>
           {rambursariInafara.length > 0 &&
